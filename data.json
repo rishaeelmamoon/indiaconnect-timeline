@@ -1,0 +1,36 @@
+{
+  "historical_events": [
+    {
+      "year": "1986",
+      "title": "The Academic Backbone (ERNET)",
+      "image": "ernet.jpg",
+      "detail1": "The story begins with the Education and Research Network (ERNET), a joint undertaking by the Department of Electronics and the UNDP.",
+      "detail2": "ERNET established the first TCP/IP network in India, connecting premier institutions like the IITs and IISc Bangalore.",
+      "detail3": "At this stage, the internet was a privileged tool strictly limited to the academic and research elite."
+    },
+    {
+      "year": "1995",
+      "title": "Independence Day for the Internet",
+      "image": "IndiaInternet.jpg",
+      "detail1": "On August 15, 1995, Videsh Sanchar Nigam Ltd (VSNL) launched India's first public internet service.",
+      "detail2": "Users relied on noisy dial-up modems with a top speed of just 9.6 kbps.",
+      "detail3": "Access was a luxury; a student account cost a staggering ₹15,000 per year."
+    },
+    {
+      "year": "2004",
+      "title": "The Broadband Policy Era",
+      "image": "broadband.jpg",
+      "detail1": "The Government of India introduced the Broadband Policy, defining broadband as an always-on connection.",
+      "detail2": "This policy broke the monopoly of state-run telecom providers, allowing private players like Airtel to expand.",
+      "detail3": "It marked the death of dial-up and the beginning of the home internet culture."
+    },
+    {
+      "year": "2016",
+      "title": "The Jio Digital Revolution",
+      "image": "jio-launch.jpg",
+      "detail1": "Reliance Jio launched a nationwide 4G network offering free voice and data services.",
+      "detail2": "Data costs plummeted from ₹250 per GB to less than ₹10.",
+      "detail3": "This brought hundreds of millions of rural Indians online, creating a massive digital economy."
+    }
+  ]
+}

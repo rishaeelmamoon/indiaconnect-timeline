@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline - IndiaConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>IndiaConnect</h1>
+        <nav>
+            <a href="index.html" class="active">Timeline</a>
+            <a href="about.html">Overview</a>
+            <a href="contact.html">Contact</a>
+            <button id="theme-toggle" aria-label="Toggle Dark Mode">🌙</button>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h2>Digital India Journey</h2>
+        <p>From 9.6kbps dial-up to the 5G era.</p>
+        
+        <div class="controls">
+            <input type="text" id="search-box" placeholder="Search events (e.g., 'Jio')...">
+            <select id="sort-select">
+                <option value="asc">Year: Oldest First</option>
+                <option value="desc">Year: Newest First</option>
+            </select>
+        </div>
+    </div>
+
+    <main id="main-content-area" class="container">
+        <div class="loading-spinner"></div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 IndiaConnect History Project</p>
+    </footer>
+
+    <script src="view-logic.js"></script>
+</body>
+</html>
